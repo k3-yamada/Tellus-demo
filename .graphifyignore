@@ -1,0 +1,5 @@
+# graphifyのグラフから除外するパス(書式は .gitignore と同じ)
+# 2026-11-05 グラフの構成を分析して決定。
+
+# 生成されたデータスキーマ(140ノード)
+docs/schema/infrastructure_data.v2.json
